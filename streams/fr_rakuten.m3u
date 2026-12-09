@@ -93,3 +93,8 @@ https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovela
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ScreamIN.fr@SD",Zylo ScreamIN (1080p)
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="StingrayChansons.fr",Stingray Chansons (1080p) [Geo-blocked]
+https://cloudfront.net
+#EXTINF:-1 tvg-id="StingrayTotalHitsFrance.fr",Stingray Total Hits France (1080p) [Geo-blocked]
+https://cloudfront.net
+
