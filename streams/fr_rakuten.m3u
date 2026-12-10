@@ -93,3 +93,8 @@ https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovela
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ScreamIN.fr@SD",Zylo ScreamIN (1080p)
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-id="NostalgieTubes.fr@SD",Nostalgie Tubes (1080p)
+https://nrjnostalgietubes-channel.vodfactorychannels.com/manifest.mpd?distribution_platform_code=oqee&insertion_platform_code=broadpeak&site_domain=oqee.tv&site_name=Free+TV&channel_code=nostalgie-tubes&context=linear&bpkio_serviceid=ba9a56ce0a9bfa26caeecc4c71018cd4
+#EXTINF:-1 tvg-id="NRJcozy.fr@SD",NRJ Cozy (1080p)
+https://nrjcozy-channel.vodfactorychannels.com/manifest.mpd?bpkio_serviceid=ba9a56ce0a9bfa268b08f2bfd35f1ae5&bpkio_sessionid=10d0b252e210-1c6666f5-fe48-46bb-951c-828c579c0cda
+
